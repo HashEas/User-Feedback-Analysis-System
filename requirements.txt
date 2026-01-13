@@ -1,0 +1,9 @@
+crewai>=0.86.0,<2.0.0
+streamlit==1.29.0
+pandas>=2.2.3
+python-dotenv==1.0.0
+openai>=1.13.3
+langchain>=0.1.9
+langchain-openai>=0.0.5
+langchain-community>=0.0.29
+langchain-core>=0.1.33
